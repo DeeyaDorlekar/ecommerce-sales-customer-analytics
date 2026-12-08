@@ -30,6 +30,11 @@ The project includes data from:
 - Product Category Translation
 
 ## Dashboards
+### Dashboard 1 – Sales Overview
+![Sales Overview](E-Commerce%20Sales%20Dashboard.png)
+
+### Dashboard 2 – Customer & Payment Insights
+![Customer & Payment Insights](Customer%20%26%20Payment%20Insights.png)
 
 ### 1. Sales Overview
 Provides an overview of:
